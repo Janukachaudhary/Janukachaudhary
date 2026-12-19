@@ -2,8 +2,6 @@
   <!-- Aesthetic Header Banner with Live Animated Mini-Bots & Rotating Avatar Ring -->
   <img src="./header.svg" alt="Januka Chaudhary" width="100%" />
 
-  <h1>Januka Chaudhary</h1>
-
   <!-- Animated Typing Subtitle -->
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=480&lines=Web+Developer;Frontend+Developer;Visual+Designer" alt="Typing SVG" />
