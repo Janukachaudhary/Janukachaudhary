@@ -1,6 +1,8 @@
 <div align="center">
-  <!-- Aesthetic Header Banner with Live Animated Mini-Bots -->
+  <!-- Aesthetic Header Banner with Live Animated Mini-Bots & Rotating Avatar Ring -->
   <img src="./header.svg" alt="Januka Chaudhary" width="100%" />
+
+  <h1>Januka Chaudhary</h1>
 
   <!-- Animated Typing Subtitle -->
   <a href="https://git.io/typing-svg">
@@ -53,6 +55,7 @@
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
@@ -84,4 +87,44 @@
         <p>
           <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
           <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-          <img src="
+          <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
+        </p>
+        <a href="https://github.com/Janukachaudhary/my-portfolio"><strong>View Repository →</strong></a>
+      </div>
+    </td>
+    <td width="33%" valign="top">
+      <div align="center">
+        <img src="https://img.shields.io/badge/Caffino-D97706?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Caffino" />
+        <br/><br/>
+        <p>Modern coffee shop landing page focused on clean layout, warm visual hierarchy, and expressive typography.</p>
+        <p>
+          <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+          <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+          <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        </p>
+        <strong>Web UI Showcase</strong>
+      </div>
+    </td>
+    <td width="33%" valign="top">
+      <div align="center">
+        <img src="https://img.shields.io/badge/Expense_Tracker-10B981?style=for-the-badge&logo=cashapp&logoColor=white" alt="Expense Tracker" />
+        <br/><br/>
+        <p>Minimal interactive dashboard for tracking expenses with real-time state updates, filtering, and live calculations.</p>
+        <p>
+          <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+          <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
+        </p>
+        <strong>Interactive App</strong>
+      </div>
+    </td>
+  </tr>
+</table>
+</div>
+
+<br/>
+
+---
+
+<div align="center">
+  <sub>Thanks for stopping by! Feel free to reach out or explore my repositories.</sub>
+</div>
