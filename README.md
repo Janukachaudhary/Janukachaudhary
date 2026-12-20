@@ -121,8 +121,11 @@
 
 <br/>
 
----
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Janukachaudhary&color=0e75b6&style=flat-square" alt="Januka Chaudhary Profile Views" />
+</p>
+
 
 <div align="center">
-  <sub>Thanks for stopping by! Feel free to reach out or explore my repositories.</sub>
+  <h4>Thanks for stopping by! Feel free to reach out or explore my repositories.</h4>
 </div>
